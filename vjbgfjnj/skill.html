@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Ibrahim Aishat</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .skills-section {
+            max-width: 900px;
+            margin: 110px auto 40px auto;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(79,140,255,0.08);
+            padding: 48px 36px;
+            animation: fadeIn 1.2s cubic-bezier(.4,0,.2,1);
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 32px;
+            margin-top: 32px;
+        }
+        .skill-card {
+            background: #f4f6fb;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(79,140,255,0.07);
+            padding: 28px 18px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .skill-card:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 8px 32px rgba(79,140,255,0.13);
+        }
+        .skill-icon {
+            font-size: 2.2rem;
+            color: #4f8cff;
+            margin-bottom: 10px;
+        }
+        .skill-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .skill-desc {
+            font-size: 1rem;
+            color: #333;
+        }
+        @media (max-width: 600px) {
+            .skills-section {
+                padding: 20px 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar fluid-navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">Ibrahim Aishat</a>
+            <div class="navbar-links">
+                <a href="index.html">Home</a>
+                <a href="skill.html">Skills</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="mailto:princessaigirl981@gmail.com" style="color:#4f8cff; font-weight:700; margin-left:32px;">princessaigirl981@gmail.com</a>
+            </div>
+        </div>
+    </nav>
+    <section class="skills-section">
+        <div style="text-align:center; margin-bottom:32px; color:#2563eb; font-weight:500; font-size:1.1rem;">Contact: <a href="mailto:princessaigirl981@gmail.com" style="color:#2563eb; font-weight:700;">princessaigirl981@gmail.com</a></div>
+    <h2 style="color:#4f8cff;">My Skills</h2>
+    <p style="max-width:600px; margin:0 auto 24px auto; color:#333;">I have a strong foundation in front-end web development, with a passion for creating beautiful, interactive, and user-friendly websites. My skills also extend to AI-powered marketing and modern web technologies.</p>
+    <div style="text-align:center; margin-bottom:32px; color:#2563eb; font-weight:500; font-size:1.1rem;">Always learning, always building. Here are some of the tools and technologies I use to bring ideas to life:</div>
+        <div class="skills-grid">
+            <div class="skill-card" style="animation: fadeInUp 1s;">
+                <div class="skill-icon">&#128187;</div>
+                <div class="skill-title">HTML5 & CSS3</div>
+                <div class="skill-desc">Semantic, accessible markup and modern, responsive layouts with CSS Grid & Flexbox.</div>
+            </div>
+            <div class="skill-card" style="animation: fadeInUp 1s 0.1s backwards;">
+                <div class="skill-icon">&#128736;</div>
+                <div class="skill-title">JavaScript (ES6+)</div>
+                <div class="skill-desc">Dynamic, interactive web experiences and UI logic using modern JavaScript.</div>
+            </div>
+            <div class="skill-card" style="animation: fadeInUp 1s 0.2s backwards;">
+                <div class="skill-icon">&#128640;</div>
+                <div class="skill-title">React</div>
+                <div class="skill-desc">Component-based architecture for scalable, maintainable web apps.</div>
+            </div>
+            <div class="skill-card" style="animation: fadeInUp 1s 0.3s backwards;">
+                <div class="skill-icon">TS</div>
+                <div class="skill-title">TypeScript</div>
+                <div class="skill-desc">Type-safe JavaScript for robust, error-resistant codebases.</div>
+            </div>
+            <div class="skill-card" style="animation: fadeInUp 1s 0.4s backwards;">
+                <div class="skill-icon">&#129302;</div>
+                <div class="skill-title">AI-Powered Marketing</div>
+                <div class="skill-desc">Leveraging AI tools for SEO, analytics, and campaign optimization.</div>
+            </div>
+            <div class="skill-card" style="animation: fadeInUp 1s 0.5s backwards;">
+                <div class="skill-icon">C#</div>
+                <div class="skill-title">C# (Bonus)</div>
+                <div class="skill-desc">Experience with C# for backend and automation tasks.</div>
+            </div>
+        </div>
+    </section>
+    <script>
+    // Animate skill cards
+    document.querySelectorAll('.skill-card').forEach((el, i) => {
+        el.style.opacity = 0;
+        setTimeout(() => {
+            el.style.opacity = 1;
+            el.style.transform = 'translateY(0)';
+            el.style.transition = 'opacity 0.8s, transform 0.8s';
+        }, 400 + i * 200);
+    });
+    // Fluid navbar animation on scroll
+    const navbar = document.querySelector('.fluid-navbar');
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+        const current = window.scrollY;
+        if (current > 60) {
+            navbar.style.background = 'rgba(255,255,255,0.92)';
+            navbar.style.boxShadow = '0 4px 18px rgba(79,140,255,0.10)';
+            navbar.style.backdropFilter = 'blur(6px)';
+            navbar.style.transform = (current > lastScroll) ? 'translateY(-60px)' : 'translateY(0)';
+        } else {
+            navbar.style.background = '';
+            navbar.style.boxShadow = '';
+            navbar.style.backdropFilter = '';
+            navbar.style.transform = 'translateY(0)';
+        }
+        lastScroll = current;
+    });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
